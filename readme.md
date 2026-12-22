@@ -2,3 +2,10 @@ fastapi==0.115.6
 pydantic==2.10.4
 scikit-learn==1.6.1
 pytest==8.3.4
+
+## Week 1 Progress
+
+- Repository initialized.
+- Synthetic dataset generated.
+- Automated tests successfully executed.
+- Project documentation added.
